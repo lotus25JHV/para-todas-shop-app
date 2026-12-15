@@ -1,0 +1,1 @@
+# para-todas-shop-app
